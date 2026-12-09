@@ -1,0 +1,60 @@
+{
+  "model": "LogReg + GB features v2 (NaN-native, 100x4)",
+  "threshold": 0.13,
+  "cv_dev": {
+    "F1": 0.9908,
+    "F1_std": 0.0033,
+    "Precision": 0.9862,
+    "Recall": 0.9954,
+    "PR_AUC": 0.9796
+  },
+  "holdout": {
+    "F1": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "PR_AUC": 1.0,
+    "Accuracy": 1.0
+  },
+  "all_models_cv": [
+    {
+      "model": "LogReg + GB features v2 (NaN-native, 100x4)",
+      "F1": 0.9908,
+      "F1_std": 0.0033,
+      "Precision": 0.9862,
+      "Recall": 0.9954,
+      "PR_AUC": 0.9796
+    },
+    {
+      "model": "LightGBM alone (balanced)",
+      "F1": 0.9861,
+      "F1_std": 0.0,
+      "Precision": 0.9861,
+      "Recall": 0.9861,
+      "PR_AUC": 0.9988
+    },
+    {
+      "model": "LogReg (balanced)",
+      "F1": 0.9861,
+      "F1_std": 0.0,
+      "Precision": 0.9861,
+      "Recall": 0.9861,
+      "PR_AUC": 0.9462
+    },
+    {
+      "model": "LogReg + SMOTE",
+      "F1": 0.9861,
+      "F1_std": 0.0,
+      "Precision": 0.9861,
+      "Recall": 0.9861,
+      "PR_AUC": 0.9462
+    },
+    {
+      "model": "LogReg + GB features v1 (imputed, 40x4)",
+      "F1": 0.9861,
+      "F1_std": 0.0,
+      "Precision": 0.9861,
+      "Recall": 0.9861,
+      "PR_AUC": 0.9458
+    }
+  ]
+}
